@@ -1,0 +1,5 @@
+Welcome to the JDBCLib wiki!
+make jdbc easy.
+1.support insert,delete,update,select sql.
+2.support transfer data from one database to other database.
+3.support batch commit;
